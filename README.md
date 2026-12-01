@@ -12,6 +12,9 @@
 </div>
 
 <div align="center">
+  <a href="https://khommo247.com" target="_blank">
+    <img src="https://img.shields.io/badge/WEBSITE-KHOMMO247.COM-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Kho MMO 247"/>
+  </a>
   <a href="https://github.com/qp240704?tab=followers">
     <img src="https://img.shields.io/github/followers/qp240704?label=Followers&style=for-the-badge&color=0f172a&labelColor=38bdf8&logo=github" alt="Followers"/>
   </a>
@@ -30,7 +33,11 @@
 ### 🎬 Featured Projects — `Cinematic Border Beam`
 
 <div align="center">
-  <img src="./assets/featured-projects.svg" width="100%" alt="Featured Projects" />
+  <a href="https://khommo247.com" target="_blank">
+    <img src="./assets/featured-projects.svg" width="100%" alt="Featured Projects — Kho MMO 247" />
+  </a>
+  <br/>
+  <sub>🚀 Live Flagship Platform: <a href="https://khommo247.com"><b>https://khommo247.com</b></a></sub>
 </div>
 
 <img src="./assets/cinematic-divider.svg" width="100%" alt="Laser Divider" />
@@ -41,6 +48,7 @@
 {
   "developer": "qp240704",
   "role": "Full-Stack Developer & Automation Engineer",
+  "website": "https://khommo247.com",
   "location": "Vietnam 🇻🇳",
   "focus": [
     "High-Performance Web Platforms (PHP, JS, Node.js)",
