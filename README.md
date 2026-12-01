@@ -1,0 +1,98 @@
+<div align="center">
+  <img src="./assets/hero-banner.svg" width="100%" alt="qp240704 Developer Banner" />
+</div>
+
+<br/>
+
+<div align="center">
+  <!-- Typing Motion SVG -->
+  <a href="https://github.com/qp240704">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&multiline=false&repeat=true&width=780&height=48&lines=Full-Stack+Web+Developer+%26+Systems+Architect;Building+High-Performance+Web+Apps+%26+Automation+Bots;Crafting+Cinematic+Motion+UI+with+GSAP+%26+Modern+CSS;Passionate+about+Clean+Code%2C+Speed+%26+Scalability" alt="Typing SVG" />
+  </a>
+</div>
+
+<div align="center">
+  <a href="https://github.com/qp240704?tab=followers">
+    <img src="https://img.shields.io/github/followers/qp240704?label=Followers&style=for-the-badge&color=0f172a&labelColor=38bdf8&logo=github" alt="Followers"/>
+  </a>
+  <a href="https://github.com/qp240704">
+    <img src="https://komarev.com/ghpvc/?username=qp240704&label=PROFILE+VIEWS&color=6366f1&style=for-the-badge" alt="Profile Views"/>
+  </a>
+  <a href="mailto:qp240704@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-10b981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</div>
+
+<br/>
+
+---
+
+### ⚡ About Me — `dev_profile.json`
+
+```json
+{
+  "developer": "qp240704",
+  "role": "Full-Stack Developer & Automation Engineer",
+  "location": "Vietnam 🇻🇳",
+  "focus": [
+    "High-Performance Web Platforms (PHP, JS, Node.js)",
+    "Automation Tools, Proxy Systems & Telegram Bots",
+    "Interactive Motion UI (GSAP, ScrollTrigger, Micro-Interactions)",
+    "Database Optimization & Scalable Backend APIs"
+  ],
+  "motto": "Ship fast, design sharp, automate everything."
+}
+```
+
+---
+
+### 🛠️ Tech Stack & Arsenal
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=php,js,ts,py,nodejs,html,css,tailwind,mysql,mongodb,redis,git,github,docker,linux,nginx,cloudflare,vscode&perline=9" alt="Tech Stack" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/GSAP%20Motion-88CE02?style=for-the-badge&logo=greensock&logoColor=black" />
+  <img src="https://img.shields.io/badge/Three.js%203D-000000?style=for-the-badge&logo=threedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Telegram%20Bots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST%20%26%20Webhooks-6366F1?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/UI%2FUX%20Systems-EC4899?style=for-the-badge&logo=figma&logoColor=white" />
+</div>
+
+---
+
+### 📊 Live GitHub Telemetry
+
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=qp240704&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1120&title_color=38bdf8&icon_color=a855f7&text_color=e2e8f0" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=qp240704&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b1120&title_color=38bdf8&text_color=e2e8f0" alt="Top Languages" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=qp240704&theme=tokyonight&hide_border=true&background=0b1120&ring=38bdf8&fire=a855f7&currStreakLabel=38bdf8" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=qp240704&bg_color=0b1120&color=38bdf8&line=818cf8&point=10b981&area=true&hide_border=true" width="100%" alt="Activity Graph" />
+</div>
+
+---
+
+### 🏆 GitHub Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=qp240704&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub Trophies" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:1e1b4b,100:0ea5e9&height=120&section=footer&text=Thanks%20for%20visiting%20%E2%80%A2%20Let's%20build%20something%20epic!&fontSize=18&fontColor=f8fafc&animation=twinkling" width="100%" alt="Footer Wave" />
+</div>
