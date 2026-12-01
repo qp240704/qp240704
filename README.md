@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero-banner.svg" width="100%" alt="qp240704 Developer Banner" />
+  <img src="./assets/hero-banner.svg" width="100%" alt="qp240704 Cinematic Developer Banner" />
 </div>
 
 <br/>
@@ -25,7 +25,15 @@
 
 <br/>
 
----
+<img src="./assets/cinematic-divider.svg" width="100%" alt="Laser Divider" />
+
+### 🎬 Featured Projects — `Cinematic Border Beam`
+
+<div align="center">
+  <img src="./assets/featured-projects.svg" width="100%" alt="Featured Projects" />
+</div>
+
+<img src="./assets/cinematic-divider.svg" width="100%" alt="Laser Divider" />
 
 ### ⚡ About Me — `dev_profile.json`
 
@@ -44,7 +52,7 @@
 }
 ```
 
----
+<img src="./assets/cinematic-divider.svg" width="100%" alt="Laser Divider" />
 
 ### 🛠️ Tech Stack & Arsenal
 
@@ -62,7 +70,7 @@
   <img src="https://img.shields.io/badge/UI%2FUX%20Systems-EC4899?style=for-the-badge&logo=figma&logoColor=white" />
 </div>
 
----
+<img src="./assets/cinematic-divider.svg" width="100%" alt="Laser Divider" />
 
 ### 📊 Live GitHub Telemetry
 
@@ -83,7 +91,7 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=qp240704&bg_color=0b1120&color=38bdf8&line=818cf8&point=10b981&area=true&hide_border=true" width="100%" alt="Activity Graph" />
 </div>
 
----
+<img src="./assets/cinematic-divider.svg" width="100%" alt="Laser Divider" />
 
 ### 🏆 GitHub Trophies
 
@@ -94,5 +102,5 @@
 <br/>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:1e1b4b,100:0ea5e9&height=120&section=footer&text=Thanks%20for%20visiting%20%E2%80%A2%20Let's%20build%20something%20epic!&fontSize=18&fontColor=f8fafc&animation=twinkling" width="100%" alt="Footer Wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:030712,50:1e1b4b,100:0ea5e9&height=120&section=footer&text=Thanks%20for%20visiting%20%E2%80%A2%20Let's%20build%20something%20cinematic!&fontSize=18&fontColor=f8fafc&animation=twinkling" width="100%" alt="Footer Wave" />
 </div>
