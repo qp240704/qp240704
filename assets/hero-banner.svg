@@ -169,11 +169,11 @@
     <text x="910" y="52" class="hud-mono" fill="#64748b">ISO 800 · F/1.4 · LIVE</text>
 
     <!-- Glitch Chromatic Aberration Layers -->
-    <text x="72" y="182" class="title glitch-cyan" fill="#38bdf8">Hi, I'm qp240704</text>
-    <text x="72" y="182" class="title glitch-pink" fill="#f43f5e">Hi, I'm qp240704</text>
+    <text x="72" y="182" class="title glitch-cyan" fill="#38bdf8">Hi, I'm Quỳnh Văn</text>
+    <text x="72" y="182" class="title glitch-pink" fill="#f43f5e">Hi, I'm Quỳnh Văn</text>
 
     <!-- Main Title -->
-    <text x="72" y="182" class="title" fill="#f8fafc">Hi, I'm <tspan fill="url(#neonText)" filter="url(#glow)">qp240704</tspan></text>
+    <text x="72" y="182" class="title" fill="#f8fafc">Hi, I'm <tspan fill="url(#neonText)" filter="url(#glow)">Quỳnh Văn</tspan></text>
 
     <!-- Anamorphic Lens Flare Streak -->
     <rect class="flare" x="60" y="185" width="580" height="3" rx="1.5" fill="url(#lensFlare)"/>

@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://khommo247.com" target="_blank">
-    <img src="./assets/hero-ai-dev-motion.gif" width="100%" alt="Quỳnh Văn — Cinematic AI Developer Motion Banner" />
+    <img src="./assets/hero-banner.svg" width="100%" alt="Quỳnh Văn — Cinematic Developer Banner" />
   </a>
 </div>
 
