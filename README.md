@@ -75,28 +75,20 @@
 ### 📊 Live GitHub Telemetry
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=qp240704&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1120&title_color=38bdf8&icon_color=a855f7&text_color=e2e8f0" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=qp240704&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b1120&title_color=38bdf8&text_color=e2e8f0" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=qp240704&theme=tokyonight" width="100%" alt="GitHub Profile Details & Contribution Graph" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img height="185" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=qp240704&theme=tokyonight" alt="GitHub Stats" />
+  <img height="185" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=qp240704&theme=tokyonight" alt="Top Languages" />
 </div>
 
 <br/>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=qp240704&theme=tokyonight&hide_border=true&background=0b1120&ring=38bdf8&fire=a855f7&currStreakLabel=38bdf8" alt="GitHub Streak" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=qp240704&bg_color=0b1120&color=38bdf8&line=818cf8&point=10b981&area=true&hide_border=true" width="100%" alt="Activity Graph" />
-</div>
-
-<img src="./assets/cinematic-divider.svg" width="100%" alt="Laser Divider" />
-
-### 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=qp240704&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub Trophies" />
 </div>
 
 <br/>
