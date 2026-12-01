@@ -1,5 +1,7 @@
 <div align="center">
-  <img src="./assets/hero-banner.svg" width="100%" alt="qp240704 Cinematic Developer Banner" />
+  <a href="https://khommo247.com" target="_blank">
+    <img src="./assets/hero-ai-dev.jpg" width="100%" alt="qp240704 — Cinematic AI Developer Banner" />
+  </a>
 </div>
 
 <br/>
