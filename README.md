@@ -48,7 +48,7 @@
 
 ```json
 {
-  "developer": "qp240704",
+  "developer": "Quỳnh Văn (@qp240704)",
   "role": "Full-Stack Developer & Automation Engineer",
   "website": "https://khommo247.com",
   "location": "Vietnam 🇻🇳",
