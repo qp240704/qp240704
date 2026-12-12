@@ -59,7 +59,7 @@
 
     .logo-float { transform-origin: 450px 276px; animation: heroFloat 4.2s ease-in-out infinite; }
 
-    /* Dynamic Animated Shopping Cart (Drive, wheelie tilt, bounce & settle) */
+    /* Dynamic Animated Shopping Cart (Drive, wheelie tilt, bounce and settle) */
     .cart-motion {
       transform-origin: 345px 310px;
       animation: cartDrive 2.2s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
