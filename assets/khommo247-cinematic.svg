@@ -1,0 +1,296 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="100%" height="520">
+  <defs>
+    <!-- Deep Space / Cinema Backdrop -->
+    <radialGradient id="cinemaBg" cx="50%" cy="48%" r="60%">
+      <stop offset="0%" stop-color="#0a1f3d"/>
+      <stop offset="45%" stop-color="#050d1f"/>
+      <stop offset="100%" stop-color="#02050d"/>
+    </radialGradient>
+
+    <!-- Plasma Energy Core (Inspired by Image 2 — Cyan/Blue + Solar Fire Rim) -->
+    <radialGradient id="plasmaCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="28%" stop-color="#38bdf8" stop-opacity="0.72"/>
+      <stop offset="58%" stop-color="#0284c7" stop-opacity="0.45"/>
+      <stop offset="82%" stop-color="#f97316" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="fireHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="68%" stop-color="#fb923c" stop-opacity="0"/>
+      <stop offset="86%" stop-color="#f97316" stop-opacity="0.65"/>
+      <stop offset="93%" stop-color="#fde047" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#ea580c" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Logo Gradients -->
+    <linearGradient id="cyanMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#67e8f9"/>
+      <stop offset="45%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+
+    <linearGradient id="silverMetal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+
+    <linearGradient id="darkPlate" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f294a"/>
+      <stop offset="100%" stop-color="#040d1e"/>
+    </linearGradient>
+
+    <linearGradient id="shineSweep" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="flareBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Organic Plasma Fire Turbulence Filter -->
+    <filter id="plasmaDistort" x="-25%" y="-25%" width="150%" height="150%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.025" numOctaves="3" seed="7" result="noise">
+        <animate attributeName="baseFrequency" values="0.022;0.032;0.022" dur="5s" repeatCount="indefinite"/>
+      </feTurbulence>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="18" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+
+    <filter id="neonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="frameClip">
+      <rect width="800" height="520" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    /* 1. Plasma Energy Sphere Animations */
+    .plasma-spin-cw {
+      transform-origin: 400px 255px;
+      animation: spinCW 18s linear infinite;
+    }
+    .plasma-spin-ccw {
+      transform-origin: 400px 255px;
+      animation: spinCCW 12s linear infinite;
+    }
+    .plasma-pulse {
+      transform-origin: 400px 255px;
+      animation: energyBreath 3.6s ease-in-out infinite;
+    }
+
+    /* 2. Dissected Logo Part Animations */
+    .part-k-core {
+      transform-origin: 410px 205px;
+      animation: kFloat 4s ease-in-out infinite;
+    }
+    .part-speed-lines {
+      animation: speedDash 1.8s ease-in-out infinite;
+    }
+    .part-cart {
+      transform-origin: 285px 255px;
+      animation: cartDrive 3.2s ease-in-out infinite;
+    }
+    .part-wheel-1 {
+      transform-origin: 256px 294px;
+      animation: spinCW 1.4s linear infinite;
+    }
+    .part-wheel-2 {
+      transform-origin: 318px 294px;
+      animation: spinCW 1.4s linear infinite;
+    }
+    .part-clock-ring {
+      transform-origin: 530px 215px;
+      animation: spinCW 6s linear infinite;
+    }
+    .part-clock-text {
+      transform-origin: 530px 215px;
+      animation: pulseText 2.4s ease-in-out infinite;
+    }
+    .part-khommo-bar {
+      transform-origin: 400px 358px;
+      animation: barFloat 4s ease-in-out 0.3s infinite;
+    }
+    .part-badge-247 {
+      transform-origin: 400px 428px;
+      animation: barFloat 4s ease-in-out 0.6s infinite;
+    }
+    .light-sweep {
+      animation: sweepAcross 4.2s ease-in-out infinite;
+    }
+    .flare-pulse {
+      transform-origin: 400px 318px;
+      animation: flareGlow 3s ease-in-out infinite;
+    }
+    .spark-1 { animation: sparkRise 3.2s ease-out infinite; }
+    .spark-2 { animation: sparkRise 4.1s ease-out 0.9s infinite; }
+    .spark-3 { animation: sparkRise 2.8s ease-out 1.6s infinite; }
+    .spark-4 { animation: sparkRise 3.7s ease-out 2.2s infinite; }
+
+    @keyframes spinCW { to { transform: rotate(360deg); } }
+    @keyframes spinCCW { to { transform: rotate(-360deg); } }
+    @keyframes energyBreath {
+      0%, 100% { transform: scale(0.95); opacity: 0.85; }
+      50% { transform: scale(1.06); opacity: 1; }
+    }
+    @keyframes kFloat {
+      0%, 100% { transform: translateY(0px) scale(1); }
+      50% { transform: translateY(-7px) scale(1.02); }
+    }
+    @keyframes speedDash {
+      0%, 100% { transform: translateX(0px); opacity: 0.75; }
+      50% { transform: translateX(-12px); opacity: 1; }
+    }
+    @keyframes cartDrive {
+      0%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+      40% { transform: translate(6px, -4px) rotate(-1.5deg); }
+      75% { transform: translate(-3px, 1px) rotate(1deg); }
+    }
+    @keyframes pulseText {
+      0%, 100% { transform: scale(1); opacity: 0.92; }
+      50% { transform: scale(1.07); opacity: 1; }
+    }
+    @keyframes barFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    @keyframes sweepAcross {
+      0% { transform: translateX(-450px) skewX(-24deg); }
+      45%, 100% { transform: translateX(1050px) skewX(-24deg); }
+    }
+    @keyframes flareGlow {
+      0%, 100% { transform: scaleX(0.75); opacity: 0.55; }
+      50% { transform: scaleX(1.15); opacity: 1; }
+    }
+    @keyframes sparkRise {
+      0% { transform: translateY(0px) scale(1); opacity: 0; }
+      20% { opacity: 1; }
+      100% { transform: translateY(-110px) scale(0.2); opacity: 0; }
+    }
+  </style>
+
+  <g clip-path="url(#frameClip)">
+    <!-- Deep Cinema Backdrop -->
+    <rect width="800" height="520" fill="url(#cinemaBg)"/>
+
+    <!-- LAYER 0: ANIMATED PLASMA ENERGY SPHERE (Inspired by Image 2) -->
+    <g class="plasma-pulse">
+      <circle cx="400" cy="255" r="225" fill="url(#plasmaCore)"/>
+      <circle class="plasma-spin-cw" cx="400" cy="255" r="205" fill="url(#fireHalo)" filter="url(#plasmaDistort)"/>
+      <circle class="plasma-spin-ccw" cx="400" cy="255" r="192" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="60 28 18 28" opacity="0.65"/>
+      <circle class="plasma-spin-cw" cx="400" cy="255" r="218" fill="none" stroke="#fb923c" stroke-width="1.8" stroke-dasharray="90 45 20 45" opacity="0.5"/>
+    </g>
+
+    <!-- Floating Plasma Sparks -->
+    <circle class="spark-1" cx="210" cy="390" r="3" fill="#38bdf8" filter="url(#neonGlow)"/>
+    <circle class="spark-2" cx="590" cy="380" r="2.8" fill="#fde047" filter="url(#neonGlow)"/>
+    <circle class="spark-3" cx="310" cy="430" r="2.5" fill="#67e8f9"/>
+    <circle class="spark-4" cx="505" cy="420" r="3.2" fill="#fb923c" filter="url(#neonGlow)"/>
+    <circle class="spark-2" cx="250" cy="240" r="2.2" fill="#ffffff"/>
+    <circle class="spark-1" cx="560" cy="210" r="2.5" fill="#38bdf8"/>
+
+    <!-- LAYER 1: LEFT SPEED LINES (Dissected) -->
+    <g class="part-speed-lines">
+      <rect x="175" y="135" width="95" height="12" rx="6" fill="url(#cyanMetal)"/>
+      <rect x="148" y="158" width="115" height="12" rx="6" fill="url(#cyanMetal)" opacity="0.9"/>
+      <rect x="115" y="212" width="118" height="13" rx="6.5" fill="url(#cyanMetal)"/>
+      <circle cx="132" cy="246" r="7" fill="#38bdf8"/>
+      <rect x="148" y="239" width="76" height="12" rx="6" fill="#0284c7"/>
+    </g>
+
+    <!-- LAYER 2: GIANT LETTER 'K' CORE (Dissected) -->
+    <g class="part-k-core" filter="url(#neonGlow)">
+      <!-- Outer dark 3D extrusion -->
+      <path d="M 305 88 L 415 88 L 386 196 L 492 88 L 605 88 L 458 228 L 566 322 L 454 322 L 372 246 L 352 322 L 260 322 Z"
+            fill="#041229" stroke="#38bdf8" stroke-width="5" stroke-linejoin="round"/>
+      <!-- Inner bright cyan metallic K -->
+      <path d="M 320 100 L 398 100 L 368 212 L 494 100 L 580 100 L 442 228 L 542 312 L 462 312 L 368 232 L 344 312 L 278 312 Z"
+            fill="url(#cyanMetal)" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round"/>
+    </g>
+
+    <!-- LAYER 3: 24/7 ROTATING CLOCK ARROW (Dissected) -->
+    <g>
+      <!-- Rotating Outer Circular Arrow -->
+      <g class="part-clock-ring" filter="url(#neonGlow)">
+        <circle cx="530" cy="215" r="76" fill="#041229" fill-opacity="0.88" stroke="#0ea5e9" stroke-width="3"/>
+        <path d="M 468 215 A 62 62 0 1 1 578 254" fill="none" stroke="url(#cyanMetal)" stroke-width="13" stroke-linecap="round"/>
+        <!-- Arrowhead -->
+        <polygon points="596,216 564,256 608,266" fill="#38bdf8" stroke="#ffffff" stroke-width="1.5"/>
+        <!-- Clock Ticks -->
+        <line x1="530" y1="158" x2="530" y2="168" stroke="#e2e8f0" stroke-width="3"/>
+        <line x1="530" y1="262" x2="530" y2="272" stroke="#e2e8f0" stroke-width="3"/>
+        <line x1="473" y1="215" x2="483" y2="215" stroke="#e2e8f0" stroke-width="3"/>
+      </g>
+      <!-- Pulsing 24/7 Text -->
+      <g class="part-clock-text">
+        <text x="530" y="228" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-weight="900" font-style="italic" font-size="38" fill="#ffffff" stroke="#041229" stroke-width="1.5">24<tspan fill="#38bdf8">/7</tspan></text>
+      </g>
+    </g>
+
+    <!-- LAYER 4: SHOPPING CART & SPINNING WHEELS (Dissected) -->
+    <g class="part-cart">
+      <!-- Cart Frame -->
+      <path d="M 185 186 L 222 186 L 246 266 L 348 266 L 372 212 L 234 212"
+            fill="#041229" fill-opacity="0.85" stroke="url(#silverMetal)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Cart Grid -->
+      <line x1="255" y1="238" x2="358" y2="238" stroke="#67e8f9" stroke-width="4"/>
+      <line x1="278" y1="212" x2="284" y2="266" stroke="#67e8f9" stroke-width="4"/>
+      <line x1="316" y1="212" x2="312" y2="266" stroke="#67e8f9" stroke-width="4"/>
+      <!-- Spinning Wheel 1 -->
+      <g class="part-wheel-1">
+        <circle cx="256" cy="294" r="15" fill="#041229" stroke="#38bdf8" stroke-width="5"/>
+        <line x1="246" y1="294" x2="266" y2="294" stroke="#ffffff" stroke-width="2.5"/>
+        <line x1="256" y1="284" x2="256" y2="304" stroke="#ffffff" stroke-width="2.5"/>
+      </g>
+      <!-- Spinning Wheel 2 -->
+      <g class="part-wheel-2">
+        <circle cx="318" cy="294" r="15" fill="#041229" stroke="#38bdf8" stroke-width="5"/>
+        <line x1="308" y1="294" x2="328" y2="294" stroke="#ffffff" stroke-width="2.5"/>
+        <line x1="318" y1="284" x2="318" y2="304" stroke="#ffffff" stroke-width="2.5"/>
+      </g>
+    </g>
+
+    <!-- LAYER 5: KHO MMO MAIN PLATE (Dissected) -->
+    <g class="part-khommo-bar">
+      <polygon points="182,320 618,320 644,358 618,396 182,396 156,358"
+               fill="url(#darkPlate)" stroke="#38bdf8" stroke-width="4" filter="url(#neonGlow)"/>
+      <text x="400" y="376" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-weight="900" font-style="italic" font-size="56" letter-spacing="3">
+        <tspan fill="url(#silverMetal)">KHO </tspan><tspan fill="url(#cyanMetal)">MMO</tspan>
+      </text>
+      <!-- Anamorphic Flare on Top Border -->
+      <rect class="flare-pulse" x="220" y="317" width="360" height="4" rx="2" fill="url(#flareBeam)"/>
+    </g>
+
+    <!-- LAYER 6: 247 BOTTOM BADGE & WINGS (Dissected) -->
+    <g class="part-badge-247">
+      <!-- Left & Right Speed Wings -->
+      <polygon points="215,408 292,408 282,424 232,424" fill="url(#cyanMetal)"/>
+      <polygon points="238,430 292,430 284,442 252,442" fill="#0284c7"/>
+      <polygon points="585,408 508,408 518,424 568,424" fill="url(#cyanMetal)"/>
+      <polygon points="562,430 508,430 516,442 548,442" fill="#0284c7"/>
+      <!-- Center 247 Plate -->
+      <polygon points="306,396 494,396 512,426 494,458 306,458 288,426"
+               fill="url(#darkPlate)" stroke="#38bdf8" stroke-width="3.5"/>
+      <text x="400" y="443" text-anchor="middle" font-family="'Segoe UI', Impact, sans-serif" font-weight="900" font-style="italic" font-size="44" letter-spacing="4" fill="url(#silverMetal)">247</text>
+      <rect class="flare-pulse" x="315" y="456" width="170" height="3.5" rx="1.75" fill="url(#flareBeam)"/>
+    </g>
+
+    <!-- Global Cinematic Diagonal Light Sweep -->
+    <rect class="light-sweep" x="0" y="-40" width="160" height="600" fill="url(#shineSweep)"/>
+
+    <!-- Outer Neon Border -->
+    <rect x="2" y="2" width="796" height="516" rx="22" fill="none" stroke="url(#cyanMetal)" stroke-opacity="0.35" stroke-width="2"/>
+  </g>
+</svg>

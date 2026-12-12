@@ -32,14 +32,24 @@
 
 <img src="./assets/cinematic-divider.svg" width="100%" alt="Laser Divider" />
 
-### 🎬 Featured Projects — `Cinematic Border Beam`
+### 🎬 Flagship Brand — `KHO MMO 247` Cinematic Motion
+
+<div align="center">
+  <a href="https://khommo247.com" target="_blank">
+    <img src="./assets/khommo247-cinematic.svg" width="540" alt="KHO MMO 247 — Dissected Cinematic Logo Motion" />
+  </a>
+  <br/>
+  <sub>🚀 Live Flagship Platform: <a href="https://khommo247.com"><b>https://khommo247.com</b></a></sub>
+</div>
+
+<img src="./assets/cinematic-divider.svg" width="100%" alt="Laser Divider" />
+
+### ⚡ Featured Projects — `Cinematic Border Beam`
 
 <div align="center">
   <a href="https://khommo247.com" target="_blank">
     <img src="./assets/featured-projects.svg" width="100%" alt="Featured Projects — Kho MMO 247" />
   </a>
-  <br/>
-  <sub>🚀 Live Flagship Platform: <a href="https://khommo247.com"><b>https://khommo247.com</b></a></sub>
 </div>
 
 <img src="./assets/cinematic-divider.svg" width="100%" alt="Laser Divider" />
