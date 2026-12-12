@@ -36,7 +36,7 @@
 
 <div align="center">
   <a href="https://khommo247.com" target="_blank">
-    <img src="./assets/khommo247-cinematic.svg" width="540" alt="KHO MMO 247 — Dissected Cinematic Logo Motion" />
+    <img src="./assets/khommo247-cinematic.png" width="360" alt="KHO MMO 247 — Animated Transparent PNG Logo" />
   </a>
   <br/>
   <sub>🚀 Live Flagship Platform: <a href="https://khommo247.com"><b>https://khommo247.com</b></a></sub>
